@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patent Pipeline: Open Innovation Challenges</title>
+<link rel="stylesheet" href="../shared.css?v=5">
+<style>
+  .walk { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 24px; margin: 18px 0; align-items: start; }
+  ol.stages { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); }
+  ol.stages li { margin: 0; }
+  ol.stages button { font: inherit; font-size: 14px; text-align: left; width: 100%; border: none; background: none;
+    padding: 6px 10px; cursor: pointer; display: grid; grid-template-columns: 34px 1fr; gap: 4px; min-height: 36px; }
+  ol.stages button:hover { background: var(--soft); }
+  ol.stages button[aria-current="true"] { background: var(--text); color: #fff; }
+  ol.stages .no { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; padding-top: 2px; }
+  ol.stages button[aria-current="true"] .no { color: #ccc; }
+  ol.stages .who { display: block; font-size: 12px; color: var(--muted); }
+  ol.stages button[aria-current="true"] .who { color: #ccc; }
+  #detail h2 { margin-top: 0; }
+  #detail .who { color: var(--muted); font-size: 14px; margin: -4px 0 10px; }
+  #detail p { max-width: 720px; }
+  details.prompt { margin: 10px 0; border: 1px solid var(--line); }
+  details.prompt summary { cursor: pointer; padding: 8px 10px; background: var(--soft); font-size: 14px; }
+  details.prompt pre { margin: 0; padding: 12px; white-space: pre-wrap; font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; max-height: 420px; overflow: auto; }
+  pre.fixture { white-space: pre-wrap; font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--soft); padding: 12px; max-height: 300px; overflow: auto; }
+  @media (max-width: 760px) { .walk { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Patent Pipeline: Open Innovation Challenges</h1>
+
+<p class="intro">Companies publish technical challenges on Innoget seeking solutions from outside
+their organizations. Potential solutions may exist in expired patents from unrelated industries,
+where similar physical problems are described using different terminology. I developed a pipeline
+that searches across industries, evaluates candidates against the challenge requirements, estimates
+their potential performance through computational analysis, and generates proposals for human
+review.</p>
+
+<p class="intro">This demonstration presents the pipeline's 15 stages, including the original
+prompts used in each language model call. Select a stage to view its methodology and prompts.</p>
+
+<div class="walk">
+  <ol class="stages" id="stages"></ol>
+  <section id="detail" aria-live="polite"></section>
+</div>
+
+<section class="notes">
+  <h2>Example challenge</h2>
+  <p>The example below is a fictional Innoget challenge I used to test the pipeline.</p>
+  <pre class="fixture" id="fixture"></pre>
+  <p>During testing, language model calls return predefined responses so that the full pipeline can
+  be tested without making paid API calls.</p>
+</section>
+
+</main>
+<script src="walk.js?v=5"></script>
+</body>
+</html>

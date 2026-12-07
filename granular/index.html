@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Granular flow simulation explorer</title>
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<main>
+
+<h1>Granular flow simulation explorer</h1>
+
+<p class="intro">This explorer contains the 3,282 completed discrete-element simulations underlying
+my paper on dense granular flow. In each simulation, a packing of grains (typically 4,000 disks) is
+sheared at constant pressure while a thermostat controls its granular temperature Θ, a measure of
+the grains' fluctuating kinetic energy. Controlling Θ independently allows me to isolate its effect
+on the effective friction μ<sub>eff</sub> (shear stress divided by pressure).</p>
+
+<p class="intro">Each point represents the steady-state measurements from one simulation. Most
+conditions were tested across two or three independent packings. Select any point to view the
+simulation's time series.</p>
+
+<div class="layout">
+  <nav id="sets" aria-label="Sets of simulations"></nav>
+  <div class="main-col">
+    <section id="set-info" aria-live="polite"></section>
+    <div id="controls"></div>
+    <div class="plot-wrap">
+      <svg id="scatter" role="img" aria-label="Effective friction against granular temperature for the selected set"></svg>
+      <div id="legend"></div>
+    </div>
+    <p id="tip" class="tip">Hover over a dot for its values.</p>
+    <details id="runlist">
+      <summary>View all simulations in this set</summary>
+      <div class="table-wrap"><table><thead><tr id="runlist-head"></tr></thead><tbody id="runlist-body"></tbody></table></div>
+    </details>
+  </div>
+</div>
+
+<section id="run" hidden>
+  <h2 id="run-title"></h2>
+  <div class="setup">
+    <div id="picture-wrap"><svg id="picture" viewBox="-7 -8 37 38" role="img" aria-label="Sketch of this run: a window of the two-dimensional packing with the imposed shear, pressure and bath forces"></svg></div>
+    <div>
+      <table id="run-table" class="kv"></table>
+      <p id="picture-note" class="note"></p>
+    </div>
+  </div>
+  <div class="series">
+    <svg id="ts-mu" role="img" aria-label="Effective friction over the run"></svg>
+    <svg id="ts-theta" role="img" aria-label="Granular temperature over the run"></svg>
+    <svg id="ts-z" role="img" aria-label="Coordination number over the run"></svg>
+  </div>
+  <p class="note">Each simulation reaches a total shear strain of 1. The first half is discarded to
+  allow the flow to reach steady state. The darker shaded region (strain 2/3 to 1) is the averaging
+  interval used in the paper, with the resulting mean shown in orange.</p>
+  <div id="profile-wrap" hidden><svg id="profile" role="img" aria-label="Measured velocity profile"></svg></div>
+</section>
+
+<section class="notes">
+  <h2>Data coverage</h2>
+  <p>All completed simulations are shown, including those that did not meet the paper's inclusion
+  criteria for pressure stability, inertial number, thermostat control, or jamming.</p>
+  <p>Averages are computed using the paper's analysis code. Time series are downsampled from the
+  original LAMMPS logs for display. Two incomplete simulations are omitted.</p>
+  <p><a href="https://github.com/alexandermprofumo-rgb/granular-temperature-rheology">Source code (GitHub)</a> ·
+  <a href="https://doi.org/10.5281/zenodo.22879491">Simulation logs (Zenodo)</a></p>
+</section>
+
+</main>
+<script src="explorer.js?v=5"></script>
+</body>
+</html>

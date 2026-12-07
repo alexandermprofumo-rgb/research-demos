@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fourier reconstruction of shark tooth outlines</title>
+<link rel="stylesheet" href="../shared.css?v=5">
+<style>
+  .steps { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px; margin: 18px 0 8px; max-width: 980px; }
+  .steps figure { margin: 0; }
+  .steps svg { width: 100%; height: auto; border: 1px solid var(--line); background: #fff; display: block; }
+  .steps figcaption { font-size: 12.5px; line-height: 1.35; color: var(--muted); margin-top: 5px; }
+  .steps figcaption b { color: var(--text); font-weight: 600; }
+  .steps figure.here svg { border-color: #0072B2; }
+  @media (max-width: 760px) { .steps { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Fourier reconstruction of shark tooth outlines</h1>
+
+<p class="intro">The paleontology lab I worked with uses elliptic Fourier analysis to quantify and
+compare the shapes of fossil shark teeth. Preparing specimens for analysis requires extracting,
+orienting and tracing tooth images from published papers. I developed a pipeline that automates
+this process and exports Fourier coefficients in the lab's existing SHAPE file format, with human
+review of each specimen before export.</p>
+
+<div class="steps" id="steps" aria-label="The steps of the pipeline, from a paper to a SHAPE file"></div>
+<p class="small" style="margin-top:0;font-size:12px">Pipeline illustration generated using Anthropic's Claude.</p>
+
+<p class="intro">This page shows the last step on a made-up tooth, so none of the lab's data or
+the papers' figures are used. The outline is traced by the pipeline's own code. Move the slider to vary the number of
+harmonics used to reconstruct the outline.</p>
+
+<div class="demo">
+  <div class="figure">
+    <svg id="tooth" viewBox="40 20 320 320" role="img" aria-label="A synthetic tooth outline and its Fourier reconstruction"></svg>
+  </div>
+  <div class="side">
+    <label for="n">Harmonics: <strong id="nval">8</strong></label>
+    <input id="n" type="range" min="1" max="40" value="8">
+    <p class="legend"><span class="key" style="background:#bbb"></span>Traced outline
+      <span class="key" style="background:#0072B2"></span>Fourier reconstruction</p>
+    <p id="err" class="stat"></p>
+    <svg id="errplot" viewBox="0 0 300 170" role="img" aria-label="Average distance between the outline and the reconstruction against the number of harmonics"></svg>
+    <table id="coef">
+      <caption>Elliptic Fourier coefficients (pixels)</caption>
+      <thead><tr><th>n</th><th>a</th><th>b</th><th>c</th><th>d</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</div>
+
+<section class="notes">
+  <h2>Method</h2>
+  <p>Each Fourier harmonic is represented by four coefficients defining an ellipse. The sum of these
+  harmonics approximates the original outline, with higher harmonics capturing finer geometric
+  features. Prof. Clapham's lab uses 20 harmonics per specimen.</p>
+  <p>SHAPE normalizes outlines for size and orientation before comparison. This demonstration omits
+  normalization so that coefficients and reconstruction errors remain in pixel units.</p>
+</section>
+
+</main>
+<script src="efd.js?v=5"></script>
+</body>
+</html>

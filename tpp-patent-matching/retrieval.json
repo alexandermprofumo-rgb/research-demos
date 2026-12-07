@@ -1,0 +1,1538 @@
+{
+ "cutoff": 0.3,
+ "w_faiss": 0.7,
+ "w_bm25": 0.3,
+ "corpus": {
+  "patents": 40,
+  "papers": 10
+ },
+ "needs": [
+  {
+   "id": "DEMO-001",
+   "title": "Solar-powered cold box for last-mile vaccine delivery",
+   "description": "A portable insulated container that keeps vaccines between 2 and 8 degrees C for several days in places without grid electricity, recharged by a small solar panel.",
+   "requirements": [
+    "Holdover time: 72 hours at 43 C ambient",
+    "Temperature range: 2 to 8 C",
+    "Recharge: Solar panel under 100 W",
+    "Temperature logging: Alarm on excursion",
+    "Weight when loaded: Under 15 kg",
+    "Unit price: Under 400 USD"
+   ],
+   "candidates": [
+    {
+     "id": "SYN00005",
+     "type": "PATENT",
+     "title": "Thermoelectric cooler powered by a portable battery pack",
+     "combined": 1.0,
+     "faiss": 0.6712,
+     "faiss_norm": 1.0,
+     "bm25": 22.138,
+     "bm25_norm": 1.0,
+     "found_by": "both"
+    },
+    {
+     "id": "W900000001",
+     "type": "PUBLICATION",
+     "title": "Field performance of passive vaccine carriers in hot climates",
+     "combined": 1.0,
+     "faiss": 0.591,
+     "faiss_norm": 1.0,
+     "bm25": null,
+     "bm25_norm": 0.0,
+     "found_by": "pub_faiss"
+    },
+    {
+     "id": "SYN00001",
+     "type": "PATENT",
+     "title": "Phase-change insulated container for temperature-sensitive biologics",
+     "combined": 0.9541,
+     "faiss": 0.6688,
+     "faiss_norm": 0.9963,
+     "bm25": 19.109,
+     "bm25_norm": 0.8556,
+     "found_by": "both"
+    },
+    {
+     "id": "W900000002",
+     "type": "PUBLICATION",
+     "title": "Solar direct-drive refrigerators in rural health facilities: a review",
+     "combined": 0.8983,
+     "faiss": 0.53,
+     "faiss_norm": 0.8983,
+     "bm25": null,
+     "bm25_norm": 0.0,
+     "found_by": "pub_faiss"
+    },
+    {
+     "id": "SYN00003",
+     "type": "PATENT",
+     "title": "Freeze-preventing vaccine carrier with thermal buffer layer",
+     "combined": 0.8012,
+     "faiss": 0.597,
+     "faiss_norm": 0.8855,
+     "bm25": 13.839,
+     "bm25_norm": 0.6045,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00002",
+     "type": "PATENT",
+     "title": "Solar direct-drive refrigerator with ice-lined storage",
+     "combined": 0.7674,
+     "faiss": 0.5642,
+     "faiss_norm": 0.8349,
+     "bm25": 13.95,
+     "bm25_norm": 0.6098,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00036",
+     "type": "PATENT",
+     "title": "Drone delivery pod with passive cooling",
+     "combined": 0.7511,
+     "faiss": 0.5667,
+     "faiss_norm": 0.8387,
+     "bm25": 12.627,
+     "bm25_norm": 0.5467,
+     "found_by": "both"
+    },
+    {
+     "id": "W900000009",
+     "type": "PUBLICATION",
+     "title": "Evaporative coolers for smallholder vegetable storage",
+     "combined": 0.7357,
+     "faiss": 0.4326,
+     "faiss_norm": 0.7357,
+     "bm25": null,
+     "bm25_norm": 0.0,
+     "found_by": "pub_faiss"
+    },
+    {
+     "id": "SYN00027",
+     "type": "PATENT",
+     "title": "Cold storage room with thermal energy storage tank",
+     "combined": 0.6675,
+     "faiss": 0.5507,
+     "faiss_norm": 0.814,
+     "bm25": 7.992,
+     "bm25_norm": 0.3258,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00008",
+     "type": "PATENT",
+     "title": "Insulated lunch box with removable gel pack",
+     "combined": 0.6197,
+     "faiss": 0.4814,
+     "faiss_norm": 0.7071,
+     "bm25": 9.878,
+     "bm25_norm": 0.4157,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00006",
+     "type": "PATENT",
+     "title": "Vacuum insulation panel with getter for long holdover",
+     "combined": 0.6172,
+     "faiss": 0.5164,
+     "faiss_norm": 0.7612,
+     "bm25": 7.056,
+     "bm25_norm": 0.2812,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00021",
+     "type": "PATENT",
+     "title": "Battery-backed air compressor for respiratory devices",
+     "combined": 0.6035,
+     "faiss": 0.4773,
+     "faiss_norm": 0.7007,
+     "bm25": 9.057,
+     "bm25_norm": 0.3766,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00026",
+     "type": "PATENT",
+     "title": "Insulated shipping box made from recycled fibre",
+     "combined": 0.5933,
+     "faiss": 0.4819,
+     "faiss_norm": 0.7079,
+     "bm25": 7.993,
+     "bm25_norm": 0.3259,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00032",
+     "type": "PATENT",
+     "title": "Bicycle-mounted cargo cooler",
+     "combined": 0.5889,
+     "faiss": 0.4798,
+     "faiss_norm": 0.7046,
+     "bm25": 7.847,
+     "bm25_norm": 0.3189,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00025",
+     "type": "PATENT",
+     "title": "Solar charge controller for small off-grid systems",
+     "combined": 0.5555,
+     "faiss": 0.3128,
+     "faiss_norm": 0.4469,
+     "bm25": 18.131,
+     "bm25_norm": 0.809,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00004",
+     "type": "PATENT",
+     "title": "Temperature data logger with excursion alarm for cold chain",
+     "combined": 0.5496,
+     "faiss": 0.3948,
+     "faiss_norm": 0.5734,
+     "bm25": 11.524,
+     "bm25_norm": 0.4941,
+     "found_by": "both"
+    },
+    {
+     "id": "W900000010",
+     "type": "PUBLICATION",
+     "title": "Drone logistics for laboratory samples",
+     "combined": 0.5271,
+     "faiss": 0.3075,
+     "faiss_norm": 0.5271,
+     "bm25": null,
+     "bm25_norm": 0.0,
+     "found_by": "pub_faiss"
+    },
+    {
+     "id": "SYN00038",
+     "type": "PATENT",
+     "title": "Ice pack conditioning indicator",
+     "combined": 0.5223,
+     "faiss": 0.4547,
+     "faiss_norm": 0.6658,
+     "bm25": 5.089,
+     "bm25_norm": 0.1875,
+     "found_by": "both"
+    },
+    {
+     "id": "W900000008",
+     "type": "PUBLICATION",
+     "title": "Consumer attitudes toward reusable lunch containers",
+     "combined": 0.5097,
+     "faiss": 0.2971,
+     "faiss_norm": 0.5097,
+     "bm25": null,
+     "bm25_norm": 0.0,
+     "found_by": "pub_faiss"
+    },
+    {
+     "id": "SYN00007",
+     "type": "PATENT",
+     "title": "Evaporative cooling pot for vegetable storage",
+     "combined": 0.4902,
+     "faiss": 0.4259,
+     "faiss_norm": 0.6214,
+     "bm25": 5.02,
+     "bm25_norm": 0.1841,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00030",
+     "type": "PATENT",
+     "title": "Hand-crank charger for mobile phones",
+     "combined": 0.4563,
+     "faiss": 0.3675,
+     "faiss_norm": 0.5313,
+     "bm25": 7.055,
+     "bm25_norm": 0.2812,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00028",
+     "type": "PATENT",
+     "title": "Infant warmer with radiant heater",
+     "combined": 0.4488,
+     "faiss": 0.384,
+     "faiss_norm": 0.5567,
+     "bm25": 5.286,
+     "bm25_norm": 0.1968,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00019",
+     "type": "PATENT",
+     "title": "Passover humidifier for neonatal breathing circuits",
+     "combined": 0.4092,
+     "faiss": 0.3762,
+     "faiss_norm": 0.5447,
+     "bm25": 3.106,
+     "bm25_norm": 0.0929,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00035",
+     "type": "PATENT",
+     "title": "Wearable temperature patch for infants",
+     "combined": 0.3861,
+     "faiss": 0.3513,
+     "faiss_norm": 0.5063,
+     "bm25": 3.376,
+     "bm25_norm": 0.1058,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00040",
+     "type": "PATENT",
+     "title": "Foot-operated suction pump for airway clearance",
+     "combined": 0.3494,
+     "faiss": 0.2363,
+     "faiss_norm": 0.3288,
+     "bm25": 9.496,
+     "bm25_norm": 0.3975,
+     "found_by": "both"
+    }
+   ],
+   "all_patents": [
+    {
+     "id": "SYN00005",
+     "title": "Thermoelectric cooler powered by a portable battery pack",
+     "combined": 1.0,
+     "faiss_norm": 1.0,
+     "bm25_norm": 1.0
+    },
+    {
+     "id": "SYN00001",
+     "title": "Phase-change insulated container for temperature-sensitive biologics",
+     "combined": 0.9541,
+     "faiss_norm": 0.9963,
+     "bm25_norm": 0.8556
+    },
+    {
+     "id": "SYN00003",
+     "title": "Freeze-preventing vaccine carrier with thermal buffer layer",
+     "combined": 0.8012,
+     "faiss_norm": 0.8855,
+     "bm25_norm": 0.6045
+    },
+    {
+     "id": "SYN00002",
+     "title": "Solar direct-drive refrigerator with ice-lined storage",
+     "combined": 0.7674,
+     "faiss_norm": 0.8349,
+     "bm25_norm": 0.6098
+    },
+    {
+     "id": "SYN00036",
+     "title": "Drone delivery pod with passive cooling",
+     "combined": 0.7511,
+     "faiss_norm": 0.8387,
+     "bm25_norm": 0.5467
+    },
+    {
+     "id": "SYN00027",
+     "title": "Cold storage room with thermal energy storage tank",
+     "combined": 0.6675,
+     "faiss_norm": 0.814,
+     "bm25_norm": 0.3258
+    },
+    {
+     "id": "SYN00008",
+     "title": "Insulated lunch box with removable gel pack",
+     "combined": 0.6197,
+     "faiss_norm": 0.7071,
+     "bm25_norm": 0.4157
+    },
+    {
+     "id": "SYN00006",
+     "title": "Vacuum insulation panel with getter for long holdover",
+     "combined": 0.6172,
+     "faiss_norm": 0.7612,
+     "bm25_norm": 0.2812
+    },
+    {
+     "id": "SYN00021",
+     "title": "Battery-backed air compressor for respiratory devices",
+     "combined": 0.6035,
+     "faiss_norm": 0.7007,
+     "bm25_norm": 0.3766
+    },
+    {
+     "id": "SYN00026",
+     "title": "Insulated shipping box made from recycled fibre",
+     "combined": 0.5933,
+     "faiss_norm": 0.7079,
+     "bm25_norm": 0.3259
+    },
+    {
+     "id": "SYN00032",
+     "title": "Bicycle-mounted cargo cooler",
+     "combined": 0.5889,
+     "faiss_norm": 0.7046,
+     "bm25_norm": 0.3189
+    },
+    {
+     "id": "SYN00025",
+     "title": "Solar charge controller for small off-grid systems",
+     "combined": 0.5555,
+     "faiss_norm": 0.4469,
+     "bm25_norm": 0.809
+    },
+    {
+     "id": "SYN00004",
+     "title": "Temperature data logger with excursion alarm for cold chain",
+     "combined": 0.5496,
+     "faiss_norm": 0.5734,
+     "bm25_norm": 0.4941
+    },
+    {
+     "id": "SYN00038",
+     "title": "Ice pack conditioning indicator",
+     "combined": 0.5223,
+     "faiss_norm": 0.6658,
+     "bm25_norm": 0.1875
+    },
+    {
+     "id": "SYN00007",
+     "title": "Evaporative cooling pot for vegetable storage",
+     "combined": 0.4902,
+     "faiss_norm": 0.6214,
+     "bm25_norm": 0.1841
+    },
+    {
+     "id": "SYN00030",
+     "title": "Hand-crank charger for mobile phones",
+     "combined": 0.4563,
+     "faiss_norm": 0.5313,
+     "bm25_norm": 0.2812
+    },
+    {
+     "id": "SYN00028",
+     "title": "Infant warmer with radiant heater",
+     "combined": 0.4488,
+     "faiss_norm": 0.5567,
+     "bm25_norm": 0.1968
+    },
+    {
+     "id": "SYN00019",
+     "title": "Passover humidifier for neonatal breathing circuits",
+     "combined": 0.4092,
+     "faiss_norm": 0.5447,
+     "bm25_norm": 0.0929
+    },
+    {
+     "id": "SYN00035",
+     "title": "Wearable temperature patch for infants",
+     "combined": 0.3861,
+     "faiss_norm": 0.5063,
+     "bm25_norm": 0.1058
+    },
+    {
+     "id": "SYN00040",
+     "title": "Foot-operated suction pump for airway clearance",
+     "combined": 0.3494,
+     "faiss_norm": 0.3288,
+     "bm25_norm": 0.3975
+    },
+    {
+     "id": "SYN00013",
+     "title": "Reagent-free microfluidic cartridge for whole-blood analysis",
+     "combined": 0.2971,
+     "faiss_norm": 0.3533,
+     "bm25_norm": 0.1661
+    },
+    {
+     "id": "SYN00033",
+     "title": "Colorimetric urine dipstick with multiple pads",
+     "combined": 0.2706,
+     "faiss_norm": 0.2919,
+     "bm25_norm": 0.2209
+    },
+    {
+     "id": "SYN00017",
+     "title": "Bubble continuous positive airway pressure generator with water seal",
+     "combined": 0.263,
+     "faiss_norm": 0.3406,
+     "bm25_norm": 0.082
+    },
+    {
+     "id": "SYN00014",
+     "title": "Lancet with depth control for capillary sampling",
+     "combined": 0.2375,
+     "faiss_norm": 0.274,
+     "bm25_norm": 0.1523
+    },
+    {
+     "id": "SYN00015",
+     "title": "Glucose test strip with enzyme electrode",
+     "combined": 0.2256,
+     "faiss_norm": 0.2658,
+     "bm25_norm": 0.1318
+    },
+    {
+     "id": "SYN00022",
+     "title": "Mechanical ventilator with volume control mode",
+     "combined": 0.2227,
+     "faiss_norm": 0.3182,
+     "bm25_norm": 0.0
+    },
+    {
+     "id": "SYN00020",
+     "title": "Nasal prong interface sized for preterm infants",
+     "combined": 0.2178,
+     "faiss_norm": 0.175,
+     "bm25_norm": 0.3179
+    },
+    {
+     "id": "SYN00010",
+     "title": "Paper-based colorimetric strip for blood hemoglobin",
+     "combined": 0.2146,
+     "faiss_norm": 0.1975,
+     "bm25_norm": 0.2544
+    },
+    {
+     "id": "SYN00031",
+     "title": "Ceramic water filter with silver coating",
+     "combined": 0.2135,
+     "faiss_norm": 0.2956,
+     "bm25_norm": 0.022
+    },
+    {
+     "id": "SYN00018",
+     "title": "Low-flow oxygen blender using venturi entrainment",
+     "combined": 0.2102,
+     "faiss_norm": 0.2396,
+     "bm25_norm": 0.1417
+    },
+    {
+     "id": "SYN00016",
+     "title": "Water hardness test kit with titration drops",
+     "combined": 0.1985,
+     "faiss_norm": 0.1852,
+     "bm25_norm": 0.2295
+    },
+    {
+     "id": "SYN00023",
+     "title": "Snorkel mask with anti-fog coating",
+     "combined": 0.198,
+     "faiss_norm": 0.2587,
+     "bm25_norm": 0.0564
+    },
+    {
+     "id": "SYN00024",
+     "title": "Aquarium air pump with adjustable outlet",
+     "combined": 0.1941,
+     "faiss_norm": 0.2665,
+     "bm25_norm": 0.0253
+    },
+    {
+     "id": "SYN00037",
+     "title": "Mosquito net treated with long-lasting insecticide",
+     "combined": 0.1718,
+     "faiss_norm": 0.1809,
+     "bm25_norm": 0.1505
+    },
+    {
+     "id": "SYN00009",
+     "title": "Reflectance photometer for hemoglobin in capillary blood",
+     "combined": 0.1711,
+     "faiss_norm": 0.1416,
+     "bm25_norm": 0.2397
+    },
+    {
+     "id": "SYN00034",
+     "title": "Oxygen concentrator with pressure swing adsorption",
+     "combined": 0.1321,
+     "faiss_norm": 0.1855,
+     "bm25_norm": 0.0075
+    },
+    {
+     "id": "SYN00039",
+     "title": "Hemoglobin color scale printed on test card",
+     "combined": 0.0935,
+     "faiss_norm": 0.0792,
+     "bm25_norm": 0.1271
+    },
+    {
+     "id": "SYN00011",
+     "title": "Smartphone camera reading of conjunctival pallor",
+     "combined": 0.0332,
+     "faiss_norm": 0.0048,
+     "bm25_norm": 0.0994
+    },
+    {
+     "id": "SYN00012",
+     "title": "Non-invasive spectroscopic hemoglobin sensor on the fingertip",
+     "combined": 0.0211,
+     "faiss_norm": 0.0083,
+     "bm25_norm": 0.0508
+    },
+    {
+     "id": "SYN00029",
+     "title": "Pulse oximeter with motion artefact rejection",
+     "combined": 0.0076,
+     "faiss_norm": 0.0,
+     "bm25_norm": 0.0253
+    }
+   ]
+  },
+  {
+   "id": "DEMO-002",
+   "title": "Point-of-care hemoglobin test without a laboratory",
+   "description": "A handheld test that measures hemoglobin from a finger-prick drop of blood in under two minutes, usable by a community health worker.",
+   "requirements": [
+    "Sample: Single finger-prick drop",
+    "Time to result: Under 2 minutes",
+    "Accuracy: Within 1 g/dL of lab reference",
+    "Cost per test: Under 0.50 USD",
+    "Storage: Reagents stable at 30 C"
+   ],
+   "candidates": [
+    {
+     "id": "SYN00009",
+     "type": "PATENT",
+     "title": "Reflectance photometer for hemoglobin in capillary blood",
+     "combined": 1.0,
+     "faiss": 0.6336,
+     "faiss_norm": 1.0,
+     "bm25": 24.256,
+     "bm25_norm": 1.0,
+     "found_by": "both"
+    },
+    {
+     "id": "W900000004",
+     "type": "PUBLICATION",
+     "title": "Capillary versus venous hemoglobin with portable photometers",
+     "combined": 1.0,
+     "faiss": 0.5771,
+     "faiss_norm": 1.0,
+     "bm25": null,
+     "bm25_norm": 0.0,
+     "found_by": "pub_faiss"
+    },
+    {
+     "id": "W900000003",
+     "type": "PUBLICATION",
+     "title": "Accuracy of a paper hemoglobin color scale versus laboratory reference",
+     "combined": 0.8593,
+     "faiss": 0.4959,
+     "faiss_norm": 0.8593,
+     "bm25": null,
+     "bm25_norm": 0.0,
+     "found_by": "pub_faiss"
+    },
+    {
+     "id": "SYN00039",
+     "type": "PATENT",
+     "title": "Hemoglobin color scale printed on test card",
+     "combined": 0.8211,
+     "faiss": 0.5443,
+     "faiss_norm": 0.8642,
+     "bm25": 17.97,
+     "bm25_norm": 0.7204,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00010",
+     "type": "PATENT",
+     "title": "Paper-based colorimetric strip for blood hemoglobin",
+     "combined": 0.815,
+     "faiss": 0.5277,
+     "faiss_norm": 0.839,
+     "bm25": 18.835,
+     "bm25_norm": 0.7588,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00012",
+     "type": "PATENT",
+     "title": "Non-invasive spectroscopic hemoglobin sensor on the fingertip",
+     "combined": 0.7963,
+     "faiss": 0.6204,
+     "faiss_norm": 0.9799,
+     "bm25": 10.049,
+     "bm25_norm": 0.368,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00013",
+     "type": "PATENT",
+     "title": "Reagent-free microfluidic cartridge for whole-blood analysis",
+     "combined": 0.6859,
+     "faiss": 0.4846,
+     "faiss_norm": 0.7735,
+     "bm25": 12.601,
+     "bm25_norm": 0.4815,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00015",
+     "type": "PATENT",
+     "title": "Glucose test strip with enzyme electrode",
+     "combined": 0.6695,
+     "faiss": 0.4525,
+     "faiss_norm": 0.7248,
+     "bm25": 13.925,
+     "bm25_norm": 0.5404,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00014",
+     "type": "PATENT",
+     "title": "Lancet with depth control for capillary sampling",
+     "combined": 0.5692,
+     "faiss": 0.3878,
+     "faiss_norm": 0.6264,
+     "bm25": 11.568,
+     "bm25_norm": 0.4356,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00016",
+     "type": "PATENT",
+     "title": "Water hardness test kit with titration drops",
+     "combined": 0.5524,
+     "faiss": 0.3333,
+     "faiss_norm": 0.5437,
+     "bm25": 14.652,
+     "bm25_norm": 0.5727,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00033",
+     "type": "PATENT",
+     "title": "Colorimetric urine dipstick with multiple pads",
+     "combined": 0.5311,
+     "faiss": 0.4387,
+     "faiss_norm": 0.7037,
+     "bm25": 4.659,
+     "bm25_norm": 0.1282,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00029",
+     "type": "PATENT",
+     "title": "Pulse oximeter with motion artefact rejection",
+     "combined": 0.4921,
+     "faiss": 0.4066,
+     "faiss_norm": 0.6551,
+     "bm25": 4.288,
+     "bm25_norm": 0.1117,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00011",
+     "type": "PATENT",
+     "title": "Smartphone camera reading of conjunctival pallor",
+     "combined": 0.4716,
+     "faiss": 0.3227,
+     "faiss_norm": 0.5275,
+     "bm25": 9.448,
+     "bm25_norm": 0.3412,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00035",
+     "type": "PATENT",
+     "title": "Wearable temperature patch for infants",
+     "combined": 0.3238,
+     "faiss": 0.2599,
+     "faiss_norm": 0.4322,
+     "bm25": 3.376,
+     "bm25_norm": 0.0711,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00004",
+     "type": "PATENT",
+     "title": "Temperature data logger with excursion alarm for cold chain",
+     "combined": 0.3125,
+     "faiss": 0.2406,
+     "faiss_norm": 0.4028,
+     "bm25": 4.067,
+     "bm25_norm": 0.1018,
+     "found_by": "both"
+    }
+   ],
+   "all_patents": [
+    {
+     "id": "SYN00009",
+     "title": "Reflectance photometer for hemoglobin in capillary blood",
+     "combined": 1.0,
+     "faiss_norm": 1.0,
+     "bm25_norm": 1.0
+    },
+    {
+     "id": "SYN00039",
+     "title": "Hemoglobin color scale printed on test card",
+     "combined": 0.8211,
+     "faiss_norm": 0.8642,
+     "bm25_norm": 0.7204
+    },
+    {
+     "id": "SYN00010",
+     "title": "Paper-based colorimetric strip for blood hemoglobin",
+     "combined": 0.815,
+     "faiss_norm": 0.839,
+     "bm25_norm": 0.7588
+    },
+    {
+     "id": "SYN00012",
+     "title": "Non-invasive spectroscopic hemoglobin sensor on the fingertip",
+     "combined": 0.7963,
+     "faiss_norm": 0.9799,
+     "bm25_norm": 0.368
+    },
+    {
+     "id": "SYN00013",
+     "title": "Reagent-free microfluidic cartridge for whole-blood analysis",
+     "combined": 0.6859,
+     "faiss_norm": 0.7735,
+     "bm25_norm": 0.4815
+    },
+    {
+     "id": "SYN00015",
+     "title": "Glucose test strip with enzyme electrode",
+     "combined": 0.6695,
+     "faiss_norm": 0.7248,
+     "bm25_norm": 0.5404
+    },
+    {
+     "id": "SYN00014",
+     "title": "Lancet with depth control for capillary sampling",
+     "combined": 0.5692,
+     "faiss_norm": 0.6264,
+     "bm25_norm": 0.4356
+    },
+    {
+     "id": "SYN00016",
+     "title": "Water hardness test kit with titration drops",
+     "combined": 0.5524,
+     "faiss_norm": 0.5437,
+     "bm25_norm": 0.5727
+    },
+    {
+     "id": "SYN00033",
+     "title": "Colorimetric urine dipstick with multiple pads",
+     "combined": 0.5311,
+     "faiss_norm": 0.7037,
+     "bm25_norm": 0.1282
+    },
+    {
+     "id": "SYN00029",
+     "title": "Pulse oximeter with motion artefact rejection",
+     "combined": 0.4921,
+     "faiss_norm": 0.6551,
+     "bm25_norm": 0.1117
+    },
+    {
+     "id": "SYN00011",
+     "title": "Smartphone camera reading of conjunctival pallor",
+     "combined": 0.4716,
+     "faiss_norm": 0.5275,
+     "bm25_norm": 0.3412
+    },
+    {
+     "id": "SYN00035",
+     "title": "Wearable temperature patch for infants",
+     "combined": 0.3238,
+     "faiss_norm": 0.4322,
+     "bm25_norm": 0.0711
+    },
+    {
+     "id": "SYN00004",
+     "title": "Temperature data logger with excursion alarm for cold chain",
+     "combined": 0.3125,
+     "faiss_norm": 0.4028,
+     "bm25_norm": 0.1018
+    },
+    {
+     "id": "SYN00040",
+     "title": "Foot-operated suction pump for airway clearance",
+     "combined": 0.2971,
+     "faiss_norm": 0.3315,
+     "bm25_norm": 0.2169
+    },
+    {
+     "id": "SYN00018",
+     "title": "Low-flow oxygen blender using venturi entrainment",
+     "combined": 0.2819,
+     "faiss_norm": 0.3176,
+     "bm25_norm": 0.1987
+    },
+    {
+     "id": "SYN00027",
+     "title": "Cold storage room with thermal energy storage tank",
+     "combined": 0.274,
+     "faiss_norm": 0.2502,
+     "bm25_norm": 0.3297
+    },
+    {
+     "id": "SYN00021",
+     "title": "Battery-backed air compressor for respiratory devices",
+     "combined": 0.2624,
+     "faiss_norm": 0.3507,
+     "bm25_norm": 0.0564
+    },
+    {
+     "id": "SYN00038",
+     "title": "Ice pack conditioning indicator",
+     "combined": 0.2467,
+     "faiss_norm": 0.3246,
+     "bm25_norm": 0.0648
+    },
+    {
+     "id": "SYN00019",
+     "title": "Passover humidifier for neonatal breathing circuits",
+     "combined": 0.2453,
+     "faiss_norm": 0.3251,
+     "bm25_norm": 0.0591
+    },
+    {
+     "id": "SYN00030",
+     "title": "Hand-crank charger for mobile phones",
+     "combined": 0.2451,
+     "faiss_norm": 0.2948,
+     "bm25_norm": 0.129
+    },
+    {
+     "id": "SYN00020",
+     "title": "Nasal prong interface sized for preterm infants",
+     "combined": 0.2445,
+     "faiss_norm": 0.208,
+     "bm25_norm": 0.3298
+    },
+    {
+     "id": "SYN00028",
+     "title": "Infant warmer with radiant heater",
+     "combined": 0.2439,
+     "faiss_norm": 0.2748,
+     "bm25_norm": 0.1718
+    },
+    {
+     "id": "SYN00001",
+     "title": "Phase-change insulated container for temperature-sensitive biologics",
+     "combined": 0.2425,
+     "faiss_norm": 0.3464,
+     "bm25_norm": 0.0
+    },
+    {
+     "id": "SYN00034",
+     "title": "Oxygen concentrator with pressure swing adsorption",
+     "combined": 0.224,
+     "faiss_norm": 0.3134,
+     "bm25_norm": 0.0153
+    },
+    {
+     "id": "SYN00005",
+     "title": "Thermoelectric cooler powered by a portable battery pack",
+     "combined": 0.2151,
+     "faiss_norm": 0.201,
+     "bm25_norm": 0.2481
+    },
+    {
+     "id": "SYN00025",
+     "title": "Solar charge controller for small off-grid systems",
+     "combined": 0.2093,
+     "faiss_norm": 0.1748,
+     "bm25_norm": 0.2896
+    },
+    {
+     "id": "SYN00036",
+     "title": "Drone delivery pod with passive cooling",
+     "combined": 0.2035,
+     "faiss_norm": 0.2358,
+     "bm25_norm": 0.1282
+    },
+    {
+     "id": "SYN00003",
+     "title": "Freeze-preventing vaccine carrier with thermal buffer layer",
+     "combined": 0.2022,
+     "faiss_norm": 0.1531,
+     "bm25_norm": 0.3169
+    },
+    {
+     "id": "SYN00037",
+     "title": "Mosquito net treated with long-lasting insecticide",
+     "combined": 0.1764,
+     "faiss_norm": 0.1714,
+     "bm25_norm": 0.1879
+    },
+    {
+     "id": "SYN00008",
+     "title": "Insulated lunch box with removable gel pack",
+     "combined": 0.144,
+     "faiss_norm": 0.153,
+     "bm25_norm": 0.123
+    },
+    {
+     "id": "SYN00002",
+     "title": "Solar direct-drive refrigerator with ice-lined storage",
+     "combined": 0.1404,
+     "faiss_norm": 0.1231,
+     "bm25_norm": 0.1807
+    },
+    {
+     "id": "SYN00032",
+     "title": "Bicycle-mounted cargo cooler",
+     "combined": 0.1404,
+     "faiss_norm": 0.1671,
+     "bm25_norm": 0.0779
+    },
+    {
+     "id": "SYN00031",
+     "title": "Ceramic water filter with silver coating",
+     "combined": 0.1369,
+     "faiss_norm": 0.1511,
+     "bm25_norm": 0.1037
+    },
+    {
+     "id": "SYN00022",
+     "title": "Mechanical ventilator with volume control mode",
+     "combined": 0.1354,
+     "faiss_norm": 0.1597,
+     "bm25_norm": 0.0786
+    },
+    {
+     "id": "SYN00017",
+     "title": "Bubble continuous positive airway pressure generator with water seal",
+     "combined": 0.1338,
+     "faiss_norm": 0.1702,
+     "bm25_norm": 0.0489
+    },
+    {
+     "id": "SYN00023",
+     "title": "Snorkel mask with anti-fog coating",
+     "combined": 0.1293,
+     "faiss_norm": 0.1295,
+     "bm25_norm": 0.129
+    },
+    {
+     "id": "SYN00006",
+     "title": "Vacuum insulation panel with getter for long holdover",
+     "combined": 0.0722,
+     "faiss_norm": 0.0568,
+     "bm25_norm": 0.1082
+    },
+    {
+     "id": "SYN00024",
+     "title": "Aquarium air pump with adjustable outlet",
+     "combined": 0.0702,
+     "faiss_norm": 0.0699,
+     "bm25_norm": 0.0711
+    },
+    {
+     "id": "SYN00007",
+     "title": "Evaporative cooling pot for vegetable storage",
+     "combined": 0.067,
+     "faiss_norm": 0.0,
+     "bm25_norm": 0.2234
+    },
+    {
+     "id": "SYN00026",
+     "title": "Insulated shipping box made from recycled fibre",
+     "combined": 0.052,
+     "faiss_norm": 0.0298,
+     "bm25_norm": 0.1037
+    }
+   ]
+  },
+  {
+   "id": "DEMO-003",
+   "title": "Low-cost bubble CPAP for newborns in district hospitals",
+   "description": "A continuous positive airway pressure device for newborns that works from a compressed-air or oxygen concentrator source, with blended oxygen and humidity.",
+   "requirements": [
+    "Pressure: 5 to 8 cm H2O",
+    "Oxygen blending: 21 to 60 percent",
+    "Humidification: Heated or passover humidifier",
+    "Power: Runs through a 2 hour outage",
+    "Unit price: Under 1,500 USD"
+   ],
+   "candidates": [
+    {
+     "id": "SYN00017",
+     "type": "PATENT",
+     "title": "Bubble continuous positive airway pressure generator with water seal",
+     "combined": 1.0,
+     "faiss": 0.7712,
+     "faiss_norm": 1.0,
+     "bm25": 19.849,
+     "bm25_norm": 1.0,
+     "found_by": "both"
+    },
+    {
+     "id": "W900000005",
+     "type": "PUBLICATION",
+     "title": "Bubble CPAP outcomes in district hospitals",
+     "combined": 1.0,
+     "faiss": 0.8477,
+     "faiss_norm": 1.0,
+     "bm25": null,
+     "bm25_norm": 0.0,
+     "found_by": "pub_faiss"
+    },
+    {
+     "id": "SYN00018",
+     "type": "PATENT",
+     "title": "Low-flow oxygen blender using venturi entrainment",
+     "combined": 0.6535,
+     "faiss": 0.4231,
+     "faiss_norm": 0.5361,
+     "bm25": 18.529,
+     "bm25_norm": 0.9276,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00040",
+     "type": "PATENT",
+     "title": "Foot-operated suction pump for airway clearance",
+     "combined": 0.6162,
+     "faiss": 0.5601,
+     "faiss_norm": 0.7186,
+     "bm25": 8.492,
+     "bm25_norm": 0.3771,
+     "found_by": "both"
+    },
+    {
+     "id": "W900000006",
+     "type": "PUBLICATION",
+     "title": "Oxygen blending without compressed air for neonatal care",
+     "combined": 0.6095,
+     "faiss": 0.5577,
+     "faiss_norm": 0.6095,
+     "bm25": null,
+     "bm25_norm": 0.0,
+     "found_by": "pub_faiss"
+    },
+    {
+     "id": "SYN00019",
+     "type": "PATENT",
+     "title": "Passover humidifier for neonatal breathing circuits",
+     "combined": 0.5781,
+     "faiss": 0.5556,
+     "faiss_norm": 0.7126,
+     "bm25": 6.439,
+     "bm25_norm": 0.2644,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00034",
+     "type": "PATENT",
+     "title": "Oxygen concentrator with pressure swing adsorption",
+     "combined": 0.569,
+     "faiss": 0.3625,
+     "faiss_norm": 0.4553,
+     "bm25": 16.827,
+     "bm25_norm": 0.8342,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00020",
+     "type": "PATENT",
+     "title": "Nasal prong interface sized for preterm infants",
+     "combined": 0.5445,
+     "faiss": 0.5081,
+     "faiss_norm": 0.6494,
+     "bm25": 7.085,
+     "bm25_norm": 0.2999,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00021",
+     "type": "PATENT",
+     "title": "Battery-backed air compressor for respiratory devices",
+     "combined": 0.5179,
+     "faiss": 0.4732,
+     "faiss_norm": 0.6028,
+     "bm25": 7.447,
+     "bm25_norm": 0.3198,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00024",
+     "type": "PATENT",
+     "title": "Aquarium air pump with adjustable outlet",
+     "combined": 0.4312,
+     "faiss": 0.4103,
+     "faiss_norm": 0.519,
+     "bm25": 5.745,
+     "bm25_norm": 0.2264,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00028",
+     "type": "PATENT",
+     "title": "Infant warmer with radiant heater",
+     "combined": 0.4183,
+     "faiss": 0.4341,
+     "faiss_norm": 0.5507,
+     "bm25": 3.612,
+     "bm25_norm": 0.1094,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00036",
+     "type": "PATENT",
+     "title": "Drone delivery pod with passive cooling",
+     "combined": 0.4174,
+     "faiss": 0.4254,
+     "faiss_norm": 0.5392,
+     "bm25": 4.044,
+     "bm25_norm": 0.1331,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00022",
+     "type": "PATENT",
+     "title": "Mechanical ventilator with volume control mode",
+     "combined": 0.406,
+     "faiss": 0.3985,
+     "faiss_norm": 0.5033,
+     "bm25": 4.879,
+     "bm25_norm": 0.1789,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00035",
+     "type": "PATENT",
+     "title": "Wearable temperature patch for infants",
+     "combined": 0.4028,
+     "faiss": 0.4216,
+     "faiss_norm": 0.5341,
+     "bm25": 3.376,
+     "bm25_norm": 0.0964,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00029",
+     "type": "PATENT",
+     "title": "Pulse oximeter with motion artefact rejection",
+     "combined": 0.3468,
+     "faiss": 0.2678,
+     "faiss_norm": 0.329,
+     "bm25": 8.697,
+     "bm25_norm": 0.3883,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00005",
+     "type": "PATENT",
+     "title": "Thermoelectric cooler powered by a portable battery pack",
+     "combined": 0.3143,
+     "faiss": 0.2833,
+     "faiss_norm": 0.3498,
+     "bm25": 5.838,
+     "bm25_norm": 0.2315,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00006",
+     "type": "PATENT",
+     "title": "Vacuum insulation panel with getter for long holdover",
+     "combined": 0.3111,
+     "faiss": 0.2343,
+     "faiss_norm": 0.2844,
+     "bm25": 8.422,
+     "bm25_norm": 0.3732,
+     "found_by": "both"
+    },
+    {
+     "id": "SYN00001",
+     "type": "PATENT",
+     "title": "Phase-change insulated container for temperature-sensitive biologics",
+     "combined": 0.3041,
+     "faiss": 0.3298,
+     "faiss_norm": 0.4118,
+     "bm25": 2.579,
+     "bm25_norm": 0.0528,
+     "found_by": "both"
+    }
+   ],
+   "all_patents": [
+    {
+     "id": "SYN00017",
+     "title": "Bubble continuous positive airway pressure generator with water seal",
+     "combined": 1.0,
+     "faiss_norm": 1.0,
+     "bm25_norm": 1.0
+    },
+    {
+     "id": "SYN00018",
+     "title": "Low-flow oxygen blender using venturi entrainment",
+     "combined": 0.6535,
+     "faiss_norm": 0.5361,
+     "bm25_norm": 0.9276
+    },
+    {
+     "id": "SYN00040",
+     "title": "Foot-operated suction pump for airway clearance",
+     "combined": 0.6162,
+     "faiss_norm": 0.7186,
+     "bm25_norm": 0.3771
+    },
+    {
+     "id": "SYN00019",
+     "title": "Passover humidifier for neonatal breathing circuits",
+     "combined": 0.5781,
+     "faiss_norm": 0.7126,
+     "bm25_norm": 0.2644
+    },
+    {
+     "id": "SYN00034",
+     "title": "Oxygen concentrator with pressure swing adsorption",
+     "combined": 0.569,
+     "faiss_norm": 0.4553,
+     "bm25_norm": 0.8342
+    },
+    {
+     "id": "SYN00020",
+     "title": "Nasal prong interface sized for preterm infants",
+     "combined": 0.5445,
+     "faiss_norm": 0.6494,
+     "bm25_norm": 0.2999
+    },
+    {
+     "id": "SYN00021",
+     "title": "Battery-backed air compressor for respiratory devices",
+     "combined": 0.5179,
+     "faiss_norm": 0.6028,
+     "bm25_norm": 0.3198
+    },
+    {
+     "id": "SYN00024",
+     "title": "Aquarium air pump with adjustable outlet",
+     "combined": 0.4312,
+     "faiss_norm": 0.519,
+     "bm25_norm": 0.2264
+    },
+    {
+     "id": "SYN00028",
+     "title": "Infant warmer with radiant heater",
+     "combined": 0.4183,
+     "faiss_norm": 0.5507,
+     "bm25_norm": 0.1094
+    },
+    {
+     "id": "SYN00036",
+     "title": "Drone delivery pod with passive cooling",
+     "combined": 0.4174,
+     "faiss_norm": 0.5392,
+     "bm25_norm": 0.1331
+    },
+    {
+     "id": "SYN00022",
+     "title": "Mechanical ventilator with volume control mode",
+     "combined": 0.406,
+     "faiss_norm": 0.5033,
+     "bm25_norm": 0.1789
+    },
+    {
+     "id": "SYN00035",
+     "title": "Wearable temperature patch for infants",
+     "combined": 0.4028,
+     "faiss_norm": 0.5341,
+     "bm25_norm": 0.0964
+    },
+    {
+     "id": "SYN00029",
+     "title": "Pulse oximeter with motion artefact rejection",
+     "combined": 0.3468,
+     "faiss_norm": 0.329,
+     "bm25_norm": 0.3883
+    },
+    {
+     "id": "SYN00005",
+     "title": "Thermoelectric cooler powered by a portable battery pack",
+     "combined": 0.3143,
+     "faiss_norm": 0.3498,
+     "bm25_norm": 0.2315
+    },
+    {
+     "id": "SYN00006",
+     "title": "Vacuum insulation panel with getter for long holdover",
+     "combined": 0.3111,
+     "faiss_norm": 0.2844,
+     "bm25_norm": 0.3732
+    },
+    {
+     "id": "SYN00001",
+     "title": "Phase-change insulated container for temperature-sensitive biologics",
+     "combined": 0.3041,
+     "faiss_norm": 0.4118,
+     "bm25_norm": 0.0528
+    },
+    {
+     "id": "SYN00014",
+     "title": "Lancet with depth control for capillary sampling",
+     "combined": 0.2973,
+     "faiss_norm": 0.335,
+     "bm25_norm": 0.2096
+    },
+    {
+     "id": "SYN00008",
+     "title": "Insulated lunch box with removable gel pack",
+     "combined": 0.2865,
+     "faiss_norm": 0.3407,
+     "bm25_norm": 0.1602
+    },
+    {
+     "id": "SYN00038",
+     "title": "Ice pack conditioning indicator",
+     "combined": 0.2594,
+     "faiss_norm": 0.3706,
+     "bm25_norm": 0.0
+    },
+    {
+     "id": "SYN00023",
+     "title": "Snorkel mask with anti-fog coating",
+     "combined": 0.2559,
+     "faiss_norm": 0.3211,
+     "bm25_norm": 0.1037
+    },
+    {
+     "id": "SYN00026",
+     "title": "Insulated shipping box made from recycled fibre",
+     "combined": 0.2476,
+     "faiss_norm": 0.2761,
+     "bm25_norm": 0.1811
+    },
+    {
+     "id": "SYN00003",
+     "title": "Freeze-preventing vaccine carrier with thermal buffer layer",
+     "combined": 0.2425,
+     "faiss_norm": 0.2525,
+     "bm25_norm": 0.2191
+    },
+    {
+     "id": "SYN00010",
+     "title": "Paper-based colorimetric strip for blood hemoglobin",
+     "combined": 0.2405,
+     "faiss_norm": 0.229,
+     "bm25_norm": 0.2675
+    },
+    {
+     "id": "SYN00027",
+     "title": "Cold storage room with thermal energy storage tank",
+     "combined": 0.2319,
+     "faiss_norm": 0.2534,
+     "bm25_norm": 0.1815
+    },
+    {
+     "id": "SYN00002",
+     "title": "Solar direct-drive refrigerator with ice-lined storage",
+     "combined": 0.2207,
+     "faiss_norm": 0.2371,
+     "bm25_norm": 0.1824
+    },
+    {
+     "id": "SYN00032",
+     "title": "Bicycle-mounted cargo cooler",
+     "combined": 0.2109,
+     "faiss_norm": 0.2563,
+     "bm25_norm": 0.1048
+    },
+    {
+     "id": "SYN00013",
+     "title": "Reagent-free microfluidic cartridge for whole-blood analysis",
+     "combined": 0.2094,
+     "faiss_norm": 0.2568,
+     "bm25_norm": 0.0989
+    },
+    {
+     "id": "SYN00009",
+     "title": "Reflectance photometer for hemoglobin in capillary blood",
+     "combined": 0.2008,
+     "faiss_norm": 0.1442,
+     "bm25_norm": 0.3327
+    },
+    {
+     "id": "SYN00004",
+     "title": "Temperature data logger with excursion alarm for cold chain",
+     "combined": 0.1939,
+     "faiss_norm": 0.1956,
+     "bm25_norm": 0.1901
+    },
+    {
+     "id": "SYN00016",
+     "title": "Water hardness test kit with titration drops",
+     "combined": 0.1905,
+     "faiss_norm": 0.1832,
+     "bm25_norm": 0.2077
+    },
+    {
+     "id": "SYN00007",
+     "title": "Evaporative cooling pot for vegetable storage",
+     "combined": 0.1785,
+     "faiss_norm": 0.2207,
+     "bm25_norm": 0.0801
+    },
+    {
+     "id": "SYN00030",
+     "title": "Hand-crank charger for mobile phones",
+     "combined": 0.1707,
+     "faiss_norm": 0.1872,
+     "bm25_norm": 0.1322
+    },
+    {
+     "id": "SYN00039",
+     "title": "Hemoglobin color scale printed on test card",
+     "combined": 0.1697,
+     "faiss_norm": 0.1518,
+     "bm25_norm": 0.2114
+    },
+    {
+     "id": "SYN00033",
+     "title": "Colorimetric urine dipstick with multiple pads",
+     "combined": 0.1691,
+     "faiss_norm": 0.1502,
+     "bm25_norm": 0.2131
+    },
+    {
+     "id": "SYN00031",
+     "title": "Ceramic water filter with silver coating",
+     "combined": 0.1648,
+     "faiss_norm": 0.1881,
+     "bm25_norm": 0.1103
+    },
+    {
+     "id": "SYN00015",
+     "title": "Glucose test strip with enzyme electrode",
+     "combined": 0.1589,
+     "faiss_norm": 0.1782,
+     "bm25_norm": 0.1141
+    },
+    {
+     "id": "SYN00037",
+     "title": "Mosquito net treated with long-lasting insecticide",
+     "combined": 0.148,
+     "faiss_norm": 0.1281,
+     "bm25_norm": 0.1942
+    },
+    {
+     "id": "SYN00025",
+     "title": "Solar charge controller for small off-grid systems",
+     "combined": 0.1379,
+     "faiss_norm": 0.0354,
+     "bm25_norm": 0.377
+    },
+    {
+     "id": "SYN00012",
+     "title": "Non-invasive spectroscopic hemoglobin sensor on the fingertip",
+     "combined": 0.0784,
+     "faiss_norm": 0.1121,
+     "bm25_norm": 0.0
+    },
+    {
+     "id": "SYN00011",
+     "title": "Smartphone camera reading of conjunctival pallor",
+     "combined": 0.0403,
+     "faiss_norm": 0.0,
+     "bm25_norm": 0.1342
+    }
+   ]
+  }
+ ]
+}
